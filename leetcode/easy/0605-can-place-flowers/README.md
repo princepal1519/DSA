@@ -41,8 +41,8 @@ Output: false
 
 **Language:** C++  
 **Runtime:** 0 ms  
-**Memory:** 8.1 MB  
-**Submitted:** 2026-12-01T02:38:30.690Z  
+**Memory:** 8 MB  
+**Submitted:** 2026-12-01T02:38:47.049Z  
 
 ```cpp
 class Solution {
@@ -70,10 +70,8 @@ public:
                 n--;
             }
         }
-        if (n > 0) {
-            return false;
-        }
-        return true;
+      
+        return n<=0;
     }
 };
 ```
