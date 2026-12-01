@@ -23,9 +23,7 @@ public:
                 n--;
             }
         }
-        if (n > 0) {
-            return false;
-        }
-        return true;
+      
+        return n<=0;
     }
 };
