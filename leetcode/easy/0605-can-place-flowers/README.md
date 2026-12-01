@@ -42,31 +42,35 @@ Output: false
 **Language:** C++  
 **Runtime:** 0 ms  
 **Memory:** 8.1 MB  
-**Submitted:** 2026-12-01T01:39:48.790Z  
+**Submitted:** 2026-12-01T02:38:30.690Z  
 
 ```cpp
 class Solution {
 public:
     bool canPlaceFlowers(vector<int>& flowerbed, int n) {
-        int s=flowerbed.size();
-        if(s==1 &&( n==0||n==1))return true;
-        
-         for(int i=0;i<flowerbed.size();i+=2){
-            if(n==0)return true;
+        int s = flowerbed.size();
 
-            if(i==0 && (flowerbed[i]==0) &&(flowerbed[i+1]!=1)){
-                flowerbed[i]=1;
+        for (int i = 0; i < s; i++) {
+            if (i == 0 && i + 1 < s && flowerbed[i] == 0 &&
+                flowerbed[i + 1] != 1) {
+                flowerbed[i] = 1;
                 n--;
+               
             }
-            if(flowerbed[i]==1){
-                continue;
-            }
-            else if(flowerbed[i]==0 && (flowerbed[i-1]!=1 && flowerbed[i+1]!=1)){
-                flowerbed[i]=1;
+            if (i == s - 1) {
+                if (flowerbed[i] == 0 && flowerbed[i - 1] != 1) {
+                    flowerbed[i]=1;
+                    n--;
+                 
+                }
+            } 
+            else if (flowerbed[i] == 0 && flowerbed[i - 1] != 1 &&
+                       flowerbed[+1] != 1) {
+                flowerbed[i] = 1;
                 n--;
             }
         }
-        if(n>0){
+        if (n > 0) {
             return false;
         }
         return true;
