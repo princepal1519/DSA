@@ -12,6 +12,8 @@ If no such index exists, return -1.
 
  
 
+Original
+C++
  **Example 1:** 
 
  **Input:**  s = "abcacbd"
@@ -58,16 +60,16 @@ Therefore, no valid index exists, so the answer is -1.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 9 MB (beats 3.65%)  
-**Submitted:** 2026-10-23T15:50:21.032Z  
+**Runtime:** 2 ms (beats 6.05%)  
+**Memory:** 8.6 MB (beats 97.88%)  
+**Submitted:** 2026-12-04T01:15:19.925Z  
 
 ```cpp
 class Solution {
 public:
     int firstMatchingIndex(string s) {
         int n=s.length();
-        for(int i=0;i<=n/2;i++){
+        for(int i=0;i<n;i++){
             if(s[i]==s[n-i-1]){
                 return i;
             }
