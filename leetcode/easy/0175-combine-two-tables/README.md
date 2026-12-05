@@ -81,15 +81,15 @@ addressId = 1 contains information about the address of personId = 2.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 196 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-05T08:50:41.785Z  
+**Runtime:** 285 ms (beats 25.41%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-05T08:51:50.278Z  
 
 ```sql
 -- Write your PostgreSQL query statement below
 select p.firstName,p.lastName,a.city,a.state 
 from Person as p
-inner join 
+left join 
 Address as a
 on p.personId =a.personId;
 ```
