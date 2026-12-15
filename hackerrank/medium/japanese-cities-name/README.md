@@ -23,7 +23,7 @@ The **CITY** table is described as follows:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T09:56:08.896Z  
+**Submitted:** 2026-12-15T09:56:09.982Z  
 
 ```sql
 SELECT NAME FROM  CITY WHERE COUNTRYCODE='JPN';
